@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0px;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0px;
+}
+
+.wrapper {
+    background: url(img1.svg) center/contain #128008;
+    height: 100%;
+    font-family: "Science Gothic", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.congratulation {
+    max-width: 500px;
+    padding: 20px;
+    text-align: center;
+    animation: cardAppear 1.5s ease-out;
+}
+
+.title,
+.text {
+    color: #c8ffb2
+}
+
+.text {
+    animation: textAppear 1.5s both;
+    animation-delay: 1s;
+}
+
+@keyframes textAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff0202;
+    width: 200px;
+    display: inline-block;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 20px;
+    transition: all 0, 4;
+    animation: pulse 2s infinite;
+}
+
+.link:hover {
+    background-color: #51ff00;
+    transform: scale(1.08);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgb(0, 0, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(0, 233, 50, 0);
+    }
+}
+
+@keyframes cardAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
